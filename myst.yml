@@ -1,0 +1,15 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 31f7f9fc-da4e-4fbe-8afb-e30d085baa33
+  # title:
+  # description:
+  # keywords: []
+  # authors: []
+  github: https://github.com/ninocvl/Proyecto-Bitcoin-ML
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+site:
+  template: book-theme
+  # options:
+  #   favicon: favicon.ico
+  #   logo: site_logo.png
